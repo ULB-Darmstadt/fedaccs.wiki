@@ -9,7 +9,7 @@ In einem Bibliotheksverbund, der FOLIO einsetzt, können mittels der Projekterge
 Insgesamt wurde das Backend von FOLIO an zahlreichen Stellen geändert und das Frontend entsprechend angepasst und teils neu erarbeitet. Die Arbeiten am Backend wurden nach den Vorgaben der ULB Darmstadt von Knowledge Integration Ltd. (K-Int) durchgeführt, die Arbeiten am Frontend großteils durch die ULB selbst.  
 
 Die Implementierung der kollaborativen Bibliotheksnutzung in den entsprechenden FOLIO-Modulen steht in diesen GitHub-Repos frei zur Verfügung:
-•	https://github.com/ULB-Darmstadt/mod-login-saml
-•	https://github.com/ULB-Darmstadt/ui-tenant-settings
-•	https://github.com/ULB-Darmstadt/ui-sso
-•	https://github.com/ULB-Darmstadt/stripes-core
+* https://github.com/ULB-Darmstadt/mod-login-saml
+* https://github.com/ULB-Darmstadt/ui-tenant-settings
+* https://github.com/ULB-Darmstadt/ui-sso
+* https://github.com/ULB-Darmstadt/stripes-core
