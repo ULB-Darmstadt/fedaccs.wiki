@@ -1,5 +1,3 @@
-# Projekt „Kooperative Bibliotheksnutzung mit FOLIO“ (FedAccs)
-
 Gefördert vom Hessischen Ministerium für Wissenschaft und Kunst in den Jahren 2020/21.
 
 In einem Bibliotheksverbund, der FOLIO einsetzt, können mittels der Projektergebnisse die Identitäten der Nutzenden aus den Identity Management (IDM)-Systemen der verbundenen Hochschulen im Bibliothekssystem genutzt werden, es sind für die Nutzenden kein Anlegen mehrerer Konten zur Nutzung mehrerer Bibliotheken mehr notwendig und auch für die Bibliotheken entfällt der Aufwand und die Kosten der Generierung von Nutzerkonten für hochschulexterne Nutzenden. Die Nutzung der Daten aus den IDM-Systemen erlaubt es zudem dem Grundsatz der Datensparsamkeit umzusetzen: im Bibliothekssystem FOLIO werden nur noch minimale personenbezogene Daten, die für die gewöhnliche Bibliotheksnutzung sind, gespeichert (Name, Emailadresse). Weitere Daten werden nur nach Bedarf bei den IDM-Systemen abgerufen (z.B. Adressdaten im Fall ausstehender Mahngebühren).
